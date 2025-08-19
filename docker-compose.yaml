@@ -1,0 +1,10 @@
+version: '3.3'
+
+services:
+        fileserver:
+                image: httpd:2.4
+                container_name: my-http-fileserver
+                ports:
+                        - "8080:80"
+                volumes:
+                        - ./shared-files:/usr/local/apache2/htdocs/
